@@ -1,0 +1,8 @@
+# El README contiene rutas locales del ordenador: se queda solo en OneDrive.
+README.md
+# Copias de progreso exportadas
+mba-directivo-progreso-*.json
+# Archivos del sistema
+desktop.ini
+Thumbs.db
+.DS_Store
